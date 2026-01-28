@@ -1,0 +1,75 @@
+/* Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* Page background */
+body {
+    min-height: 100vh;
+    background: linear-gradient(135deg, #0f2027, #203a43, #2c5364);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: #fff;
+}
+
+/* Card */
+.profile-card {
+    background: rgba(255, 255, 255, 0.08);
+    backdrop-filter: blur(10px);
+    padding: 30px 25px;
+    border-radius: 18px;
+    width: 320px;
+    text-align: center;
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.4);
+}
+
+/* Profile image */
+.profile-image {
+    width: 140px;
+    height: 140px;
+    object-fit: cover;
+    border-radius: 50%;
+    border: 4px solid rgba(255, 255, 255, 0.6);
+    margin-bottom: 15px;
+}
+
+/* Name */
+.profile-card h1 {
+    font-size: 1.6rem;
+    margin-bottom: 6px;
+}
+
+/* Tagline */
+.tagline {
+    font-size: 0.95rem;
+    color: #cfd8dc;
+    margin-bottom: 20px;
+}
+
+/* Links */
+.links {
+    display: flex;
+    justify-content: center;
+    gap: 12px;
+}
+
+.links a {
+    text-decoration: none;
+    padding: 10px 16px;
+    border-radius: 25px;
+    background: #ffffff;
+    color: #203a43;
+    font-weight: 600;
+    font-size: 0.9rem;
+    transition: all 0.3s ease;
+}
+
+.links a:hover {
+    background: #00e5ff;
+    color: #000;
+    transform: translateY(-3px);
+}
